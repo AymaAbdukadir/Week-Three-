@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hami Minimarket</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/toastify-js/src/toastify.min.css"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/toastify-js"></script>
+  </head>
+  <body>
+    <div class="top-circle"></div>
+    <header class="header">
+      
+      <div class="logo">
+        <h1><span>Hami</span> Minimarket</h1>
+        <i class="fa-solid fa-leaf"></i>
+      </div>
+
+      <div class="nav">
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="#popular-product">popular product</a></li>
+          <li><a href="#products">products</a></li>
+          <li><a href="#about us">About Us</a></li>
+          <li><a href="#Contact us">contact us</a></li>
+        </ul>
+
+        <div class="icons">
+          <i class="fa-regular fa-heart"></i>
+
+          <div class="cart-container">
+            <i class="fa-solid fa-cart-shopping"></i>
+            <a href="cart.html" class="cart-count"></a>
+          </div>
+        </div>
+      </div>
+      <i class="fa-solid fa-bars"></i>
+    </header>
+    <!-- hero section -->
+
+    <div class="hero">
+      <img src="assets/leaf.png" alt="" class="leaf" />
+      <div class="content">
+        <h5>Hami MiniMarket</h5>
+        <h1>Fresh Local Organic Fruits and Vegetables</h1>
+        <p>
+          At Hami Minimarket, we deliver the finest fruits and vegetables,
+          freshly picked and full of flavor. Eat healthy, shop local, and enjoy
+          freshness in every bite
+        </p>
+        <div class="btns">
+          <button class="order-fresh">Order Fresh</button>
+          <button class="watch">
+            <span><i class="fa-solid fa-play"></i></span>
+            <span>watch vedio</span>
+          </button>
+        </div>
+      </div>
+      <div class="image">
+        <img src="assets/fruits-splash.png" alt="" />
+      </div>
+      <div class="left-circle"></div>
+    </div>
+
+    <!-- products section  -->
+    <div class="products">
+      <div class="popular-product" id="popular-product">
+        <h1>Popular <span>Categories</span></h1>
+        <div class="product-box">
+          <div class="box">
+            <img src="assets/mango.png" alt="" />
+            <h4>mango</h4>
+          </div>
+          <div class="box">
+            <img src="assets/strawberry.png" alt="" />
+            <h4>strawberry</h4>
+          </div>
+          <div class="box">
+            <img src="assets/grape.png" alt="" />
+            <h4>Grapes</h4>
+          </div>
+          <div class="box">
+            <img src="assets/cherry.png" alt="" />
+            <h4>chery</h4>
+          </div>
+          <div class="box">
+            <img src="assets/orange.png" alt="" />
+            <h4>Orange</h4>
+          </div>
+          <div class="box">
+            <img src="assets/avocado.png" alt="" />
+            <h4>Avacado</h4>
+          </div>
+        </div>
+      </div>
+     
+        <h1>Top products </h1>
+        
+    </div>
+
+    <div class="product-search">
+
+      <div class="input-search">
+        <i class="fa-solid fa-magnifying-glass"></i>
+        <input type="text" name="" id="product-name" placeholder="filter by " >
+      </div>
+      <div class="category">
+        <button class="btns fruits">Fruits </button>
+        <button class="btns vegetables">Vegetables </button>
+        
+      </div>
+
+<div class="price-filter">
+ 
+  <div class="price-inputs">
+    <input type="number" id="price" placeholder="filter by price " min="0">
+  
+  </div>
+  
+</div>
+
+      
+
+    </div>
+    <div class="Top-products" id="products"></div>
+
+    <div class="about" id="about us">
+      <div class="about-img">
+        <img src="assets/fruit-plate.png" alt="" />
+      </div>
+      <div class="about-content">
+        <h1>About Us <i class="fa-solid fa-carrot"></i></h1>
+        <p>
+          At Hami Supermarket, we’re passionate about bringing freshness to your
+          table every day. Our store offers a wide variety of handpicked fruits
+          and vegetables, carefully selected for quality, taste, and nutrition.
+          We work closely with local farmers to ensure that every item on our
+          shelves is fresh, natural, and sustainably grown. From juicy tropical
+          fruits to crisp garden vegetables, you’ll find everything you need to
+          prepare healthy and delicious meals for your family.
+        </p>
+        <a class="learn-more-btn"
+          >learn More <i class="fa-solid fa-arrow-right"></i
+        ></a>
+      </div>
+    </div>
+
+    <div class="contect" id="Contact us">
+      <form>
+        <h1>Contect Us</h1>
+
+        <div class="input-group">
+          <label for="name">Your Name :</label>
+          <div class="name">
+            <input
+              type="text"
+              placeholder="FirstName"
+              id="name"
+              class="first-name"
+            />
+            <input
+              type="text"
+              placeholder="LastName"
+              id="name"
+              class="last-name"
+            />
+          </div>
+        </div>
+        <label for="email">Email :</label>
+        <input
+          id="email"
+          type="email"
+          placeholder="e.g example@gamil.com"
+          class="email"
+        />
+        <label for="msg">message :</label>
+        <textarea name="" id="msg" cols="30"></textarea>
+        <button class="Submit" type="submit">Sumbit</button>
+      </form>
+    </div>
+
+    <footer class="footer">
+        
+
+      <div class="logo">
+        <h1><span>Hami</span> Minimarket</h1>
+        <i class="fa-solid fa-leaf"></i>
+      </div>
+
+      <div class="nav">
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="#popular-product">popular product</a></li>
+          <li><a href="#products">products</a></li>
+          <li><a href="#about us">About Us</a></li>
+          <li><a href="Contact us">contact us</a></li>
+        </ul>
+      </div>
+
+      <div class="social">
+        <h3>Follow Us</h3>
+        <div class="social-icons">
+          <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#"><i class="fa-brands fa-tiktok"></i></a>
+          <a href="#"><i class="fa-brands fa-whatsapp"></i></a>
+        </div>
+      </div>
+
+
+       <div class="newsletter">
+    <h3>Subscribe to Our Newsletter</h3>
+    <p>Get fresh updates, promotions & discounts straight to your inbox.</p>
+    <div class="newsletter-input">
+      <input type="email" placeholder="Enter your email" />
+      <button type="submit">Subscribe</button>
+    </div>
+  </div>
+
+      
+    </footer>
+    <div class="copyright">
+      <p>&copy; 2025 <span>Hami Minimarket</span>. All rights reserved. 🍎</p>
+    </div>
+
+    <script  type="module" src="app.js" ></script>
+  </body>
+</html>
